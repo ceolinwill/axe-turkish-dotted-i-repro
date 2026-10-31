@@ -1,6 +1,6 @@
 # axe-core: `label-content-name-mismatch` fails Turkish labels that start with a dotted capital I
 
-axe-core 4.14.0 reports `label-content-name-mismatch` (serious) on `<button aria-label="Verilerimi indir">İndir</button>` on a Turkish page. The visible word "İndir" ("Download") is in the accessible name "Verilerimi indir" ("Download my data"), and only its case differs, so it should pass. The same pattern without a dotted capital I (U+0130) passes.
+axe-core 4.14.0 reports `label-content-name-mismatch` (serious) on `<button aria-label="Verilerimi indir">İndir</button>` on a Turkish page ([dequelabs/axe-core#5512](https://github.com/dequelabs/axe-core/issues/5512)). The visible word "İndir" ("Download") is in the accessible name "Verilerimi indir" ("Download my data"), and only its case differs, so it should pass. The same pattern without a dotted capital I (U+0130) passes.
 
 ## Reproduction
 
